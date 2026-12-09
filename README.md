@@ -6,6 +6,7 @@ Every episode is a level. Each folder holds the code from the video, a challenge
 | Level | Video | Folder |
 |---|---|---|
 | 0 | Install Python + VS Code and run your first line | [`ep00-setup`](ep00-setup) |
+| 1 | Variables: how Python remembers things | [`ep01-variables`](ep01-variables) |
 
 ## Setup
 - Python 3.12 or newer from [python.org/downloads](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH**.
